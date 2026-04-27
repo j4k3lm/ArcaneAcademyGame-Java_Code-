@@ -1,0 +1,77 @@
+import java.util.*;
+
+public class QuestionDatabase {
+
+    public static List<Question> getQuestions() {
+
+        List<Question> q = new ArrayList<>();
+
+        // LEVEL 1
+        Question q1 = new Question("What is 5 + 3?");
+        q1.addChoice(new Choice("6", false));
+        q1.addChoice(new Choice("8", true));
+        q1.addChoice(new Choice("9", false));
+        q.add(q1);
+
+        Question q2 = new Question("Keys but no locks?");
+        q2.addChoice(new Choice("Piano", false));
+        q2.addChoice(new Choice("Keyboard", true));
+        q2.addChoice(new Choice("Map", false));
+        q.add(q2);
+
+        // LEVEL 2
+        Question q3 = new Question("7 x 6 = ?");
+        q3.addChoice(new Choice("40", false));
+        q3.addChoice(new Choice("42", true));
+        q3.addChoice(new Choice("48", false));
+        q.add(q3);
+
+        Question q4 = new Question("Correct spelling?");
+        q4.addChoice(new Choice("Receive", true));
+        q4.addChoice(new Choice("Recieve", false));
+        q4.addChoice(new Choice("Receeve", false));
+        q.add(q4);
+
+        // LEVEL 3
+        Question q5 = new Question("Potion doubles every 2 mins. 6 mins?");
+        q5.addChoice(new Choice("2", false));
+        q5.addChoice(new Choice("3", true));
+        q5.addChoice(new Choice("6", false));
+        q.add(q5);
+
+        Question q6 = new Question("Hydrogen is?");
+        q6.addChoice(new Choice("Light & flammable", true));
+        q6.addChoice(new Choice("Heavy", false));
+        q6.addChoice(new Choice("Solid", false));
+        q.add(q6);
+
+        // LEVEL 4
+        Question q7 = new Question("23 x 7 = ?");
+        q7.addChoice(new Choice("161", true));
+        q7.addChoice(new Choice("150", false));
+        q7.addChoice(new Choice("140", false));
+        q.add(q7);
+
+        Question q8 = new Question("1,4,9,16, ?");
+        q8.addChoice(new Choice("25", true));
+        q8.addChoice(new Choice("20", false));
+        q8.addChoice(new Choice("36", false));
+        q.add(q8);
+
+        // FINAL
+        Question q9 = new Question("2+3+\"4\" ?");
+        q9.addChoice(new Choice("54", true));
+        q9.addChoice(new Choice("9", false));
+        q9.addChoice(new Choice("234", false));
+        q.add(q9);
+
+        Question q10 = new Question("Fire is?");
+        q10.addChoice(new Choice("Not alive but grows", true));
+        q10.addChoice(new Choice("Water", false));
+        q10.addChoice(new Choice("Stone", false));
+        q.add(q10);
+
+        return q;
+    }
+}
+
